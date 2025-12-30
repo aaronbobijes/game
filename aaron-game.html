@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aaron's Letter Collector Game</title>
+  <link rel="stylesheet" href="aaron_game.css">
+</head>
+<body>
+  <div class="game-container">
+    <div class="header">
+      <h1>🎮 AARON'S LETTER COLLECTOR</h1>
+      <div class="creator-info">
+        <img src="image.jpg" alt="Aaron Bobijes" class="profile-pic">
+        <div class="creator-details">
+          <div class="name">AARON BOBIJES</div>
+          <div class="title">Game Developer</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="game-stats">
+      <div class="stat">
+        <span class="label">Score:</span>
+        <span id="score">0</span>
+      </div>
+      <div class="stat">
+        <span class="label">Level:</span>
+        <span id="level">1</span>
+      </div>
+      <div class="stat">
+        <span class="label">Lives:</span>
+        <span id="lives">❤️❤️❤️</span>
+      </div>
+    </div>
+
+    <div class="collected-letters">
+      <div class="label">Collect AARON:</div>
+      <div class="letter-slots">
+        <span id="slot-0" class="letter-slot">_</span>
+        <span id="slot-1" class="letter-slot">_</span>
+        <span id="slot-2" class="letter-slot">_</span>
+        <span id="slot-3" class="letter-slot">_</span>
+        <span id="slot-4" class="letter-slot">_</span>
+      </div>
+    </div>
+
+    <div id="game-area" class="game-area">
+      <div id="player" class="player">🚀</div>
+    </div>
+
+    <div class="controls">
+      <div class="control-info">
+        <p>Use ← → arrow keys or A/D to move</p>
+        <p>Collect letters A-A-R-O-N to spell your name!</p>
+        <p>Avoid the ❌ obstacles!</p>
+      </div>
+      <button id="start-btn" class="start-btn">START GAME</button>
+      <button id="restart-btn" class="restart-btn" style="display: none;">RESTART</button>
+    </div>
+
+    <div id="game-over" class="game-over" style="display: none;">
+      <h2>🎉 CONGRATULATIONS AARON! 🎉</h2>
+      <p>You collected your name!</p>
+      <p>Final Score: <span id="final-score">0</span></p>
+    </div>
+
+    <div class="footer">
+      <p>© 2025 <span class="highlight">Aaron Bobijes</span> | Camarines Sur Polytechnic Colleges</p>
+    </div>
+  </div>
+
+  <script src="aaron-game.js"></script>
+</body>
+</html>
